@@ -1,18 +1,31 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1100&color=3FB950&center=true&vCenter=true&width=720&lines=Sanjaya+Danushka;AppSec+%26+Bug+Bounty;Penetration+Testing;Cloud+%26+Blue+Team" alt="Sanjaya Danushka — Cybersecurity" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3B0D0D&height=150&section=header&text=SANJAYA%20DANUSHKA&fontSize=44&fontColor=FF3B3B&animation=fadeIn&fontAlignY=40" alt="Sanjaya Danushka" />
 
-# Sanjaya Danushka
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=FF3B3B&center=true&vCenter=true&width=760&lines=Sanjaya+Danushka;AppSec+%26+Bug+Bounty;Penetration+Testing;Blue+Team+%26+DFIR;Cloud+%26+DevSecOps" alt="Sanjaya Danushka — Cybersecurity" />
 
-**Cybersecurity Practitioner · Application Security · Penetration Testing · Cloud & Blue Team**
-
-`In scope. Authorized. Responsible.`
+  <img src="https://img.shields.io/badge/ROOT-whoami%20--cybersecurity-0D1117?style=for-the-badge&labelColor=FF3B3B" alt="whoami --cybersecurity" />
+  <img src="https://img.shields.io/badge/STATUS-AUTHORIZED%20SCOPE%20ONLY-0D1117?style=for-the-badge&labelColor=FF3B3B" alt="Authorized scope only" />
 
 </div>
 
 ---
 
-## About Me
+```text
+┌─[ root@sanjaya ]─[ ~/profile ]────────────────────────────────────────┐
+│ $ cat identity.json                                                   │
+│ {                                                                     │
+│   "name":     "Sanjaya Danushka",                                     │
+│   "location": "Sri Lanka",                                            │
+│   "role":     "Cybersecurity Practitioner",                           │
+│   "focus":    ["AppSec & Bug Bounty", "Pentesting / Red Team",        │
+│                "Blue Team / SOC & DFIR", "Cloud & DevSecOps"],        │
+│   "rule":     "In scope. Authorized. Responsible."                    │
+│ }                                                                     │
+└───────────────────────────────────────────────────────────────────────┘
+```
+
+## $ whoami
 
 I'm **Sanjaya Danushka**, based in Sri Lanka, focused on **offensive and defensive security** — finding real vulnerabilities in web applications and APIs, testing infrastructure safely, and building detections that catch the same techniques in a SOC.
 
@@ -20,11 +33,11 @@ Before shifting focus to security, I built full-stack applications and cloud/Dev
 
 Right now I'm building hands-on evidence through lab reports, CTF writeups, small security tools, and detection rules rather than collecting tool forks.
 
-> _"Security is a process, not a product." — Bruce Schneier_
+> `[!]` _"Security is a process, not a product." — Bruce Schneier_
 
 ---
 
-## Focus Areas
+## $ ls ./focus_areas
 
 | 🛡️ Web / AppSec & Bug Bounty | ⚔️ Pentesting / Red Team | 🔍 Blue Team / SOC & DFIR | ☁️ Cloud & DevSecOps |
 | --- | --- | --- | --- |
@@ -35,7 +48,7 @@ Right now I'm building hands-on evidence through lab reports, CTF writeups, smal
 
 ---
 
-## Tooling & Stack
+## $ cat ./toolkit.json
 
 <p>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white&labelColor=1F6FEB" alt="Python" /></a>
@@ -67,7 +80,7 @@ Right now I'm building hands-on evidence through lab reports, CTF writeups, smal
 
 ---
 
-## Featured Projects
+## $ ls -la ./featured_projects
 
 | Project | What it does |
 | --- | --- |
@@ -80,7 +93,7 @@ Right now I'm building hands-on evidence through lab reports, CTF writeups, smal
 
 ---
 
-## Labs & Practice
+## $ cat ./labs.cfg
 
 <img src="https://img.shields.io/badge/TryHackMe-0D1117?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=9EF01A" alt="TryHackMe" />
 <img src="https://img.shields.io/badge/Hack%20The%20Box-0D1117?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=9E1A1A" alt="Hack The Box" />
@@ -95,13 +108,13 @@ Right now I'm building hands-on evidence through lab reports, CTF writeups, smal
 
 ---
 
-## Background & Other Work
+## $ git log --oneline --background
 
 My engineering and DevOps work (full-stack apps, APIs, cloud infrastructure) lives on [@sanjayadanushka712](https://github.com/sanjayadanushka712). I bring that development perspective into security — especially when auditing APIs, cloud configs, and CI/CD pipelines.
 
 ---
 
-## Connect
+## $ ./connect.sh
 
 <a href="mailto:dsanjaya712@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Gmail" /></a>
 <a href="https://www.linkedin.com/in/sanjaya-danushka-51a98b249"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&labelColor=0D1117" alt="LinkedIn" /></a>
@@ -110,5 +123,5 @@ My engineering and DevOps work (full-stack apps, APIs, cloud infrastructure) liv
 ---
 
 <p align="center">
-  <sub>Always practice ethical hacking — test only systems you own or have explicit written permission to test.</sub>
+  <sub>[!] Always practice ethical hacking — test only systems you own or have explicit written permission to test.</sub>
 </p>
