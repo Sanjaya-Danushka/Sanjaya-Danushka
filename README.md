@@ -24,7 +24,7 @@ In scope. Authorized. Responsible.
 
 I work across **offensive and defensive security**: validating vulnerabilities in web applications and APIs, testing infrastructure within authorized scope, and writing detections that catch the same techniques in a SOC.
 
-My engineering background — Python, JavaScript/TypeScript, APIs, PostgreSQL, Docker, Kubernetes, Linux — shapes how I assess systems. Knowing how applications and cloud infrastructure are built makes it easier to find broken trust boundaries and write fixes that actually hold up.
+My engineering background — Linux — shapes how I assess systems. Knowing how applications and cloud infrastructure are built makes it easier to find broken trust boundaries and write fixes that actually hold up.
 
 This profile is built around hands-on evidence: lab reports, CTF writeups, small security tools, and detection rules rather than collections of tool forks. Lab work runs on **BlackArch Linux**.
 
