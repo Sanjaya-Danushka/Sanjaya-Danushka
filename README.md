@@ -14,8 +14,9 @@ $ whoami
 RED WHALE — cybersecurity practitioner focused on breaking and defending systems.
 $ cat focus
 AppSec & Bug Bounty · Pentesting / Red Team · Blue Team / SOC & DFIR · Cloud & DevSecOps
-$ echo $RULE
-In scope. Authorized. Responsible.
+$ status
+building: detection rules, lab writeups & read-only cloud audits
+open to:  security internships, CTF collaborations & responsible disclosure
 ```
 
 ## About
@@ -36,6 +37,8 @@ This profile is built around hands-on evidence: lab reports, CTF writeups, small
 | [soc-detection-lab](https://github.com/Sanjaya-Danushka/soc-detection-lab) | Sigma, Wazuh and Suricata rules mapped to MITRE ATT&CK with sample logs and a Python log analyzer |
 | [cloud-security-auditor](https://github.com/Sanjaya-Danushka/cloud-security-auditor) | Read-only AWS and Kubernetes CIS-mapped auditor with JSON, Markdown and SARIF output |
 | [pentest-notes](https://github.com/Sanjaya-Danushka/pentest-notes) | Phase-based penetration testing cheat sheets: recon, web, network, credentials, privesc, cloud, reporting |
+
+<sub>New here? Start with [pentest-notes](https://github.com/Sanjaya-Danushka/pentest-notes) for methodology, or [Browse all repositories →](https://github.com/Sanjaya-Danushka?tab=repositories).</sub>
 
 ## Focus Areas
 
@@ -62,6 +65,14 @@ This profile is built around hands-on evidence: lab reports, CTF writeups, small
 [PortSwigger Web Security Academy](https://portswigger.net/web-security) · TryHackMe · Hack The Box · OWASP Top 10 · MITRE ATT&CK · CIS Benchmarks
 
 <!-- Add personal TryHackMe / Hack The Box profile URLs here when you have them. -->
+
+## Principles
+
+```text
+[+] scope first     — written authorization, clear rules of engagement
+[+] minimal proof   — validate the flaw without dumping data or causing harm
+[+] fix-oriented    — reproducible evidence, CVSS 3.1, concrete remediation
+```
 
 ## Background
 
