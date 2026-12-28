@@ -86,13 +86,14 @@ Engineering and DevOps work lives on [@sanjayadanushka712](https://github.com/sa
       <code>github.com/sanjayadanushka712</code>
     </td>
     <td align="left">
-      <h3><code>02. personal/</code></h3>
-      <code>Purpose: Personal & Hobby Projects</code><br><br>
-      <code>Focus: Side Projects</code><br>
-      <code>Focus: Experimentation</code><br>
-      <code>Focus: Technology Exploration</code><br><br>
+      <h3><code>02. security/</code></h3>
+      <code>Purpose: Cybersecurity & Security Research</code><br><br>
+      <code>Focus: AppSec & Bug Bounty</code><br>
+      <code>Focus: Pentesting & Red Team</code><br>
+      <code>Focus: Blue Team / SOC & DFIR</code><br>
+      <code>Focus: Cloud & DevSecOps</code><br><br>
       <a href="https://github.com/Sanjaya-Danushka">
-        <img src="https://img.shields.io/badge/OPEN_HOBBY_PROFILE-15181D?style=flat-square&logo=github&logoColor=56c8f5" />
+        <img src="https://img.shields.io/badge/OPEN_SECURITY_PROFILE-15181D?style=flat-square&logo=github&logoColor=E5534B" />
       </a>
       <br>
       <code>github.com/Sanjaya-Danushka</code>
