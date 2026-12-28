@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-label="RED WHALE — Cybersecurity">
+  <g font-family="Fira Code, SFMono-Regular, Consolas, monospace">
+    <text x="6" y="48" font-size="20" fill="#3FB950">$</text>
+    <text x="30" y="52" font-size="42" font-weight="700" letter-spacing="4" fill="#E5534B">RED WHALE</text>
+    <rect x="340" y="20" width="10" height="34" fill="#E5534B" fill-opacity="0.75"/>
+    <text x="32" y="78" font-size="12.5" letter-spacing="1.2" fill="#8B949E">cybersecurity  //  appsec  ·  pentesting  ·  blue team  ·  cloud</text>
+  </g>
+</svg>
