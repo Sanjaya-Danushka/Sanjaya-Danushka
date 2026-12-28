@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sanjaya-Danushka/Sanjaya-Danushka/main/assets/red-whale-wordmark.svg" alt="RED WHALE — Cybersecurity" width="560" />
+<img src="https://github.com/Sanjaya-Danushka/Sanjaya-Danushka/raw/refs/heads/main/assets/red-whale-wordmark.svg" alt="RED WHALE — Cybersecurity" width="560" />
 
 <br>
 
