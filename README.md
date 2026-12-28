@@ -1,10 +1,10 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:3B0D0D&height=150&section=header&text=SANJAYA%20DANUSHKA&fontSize=44&fontColor=FF3B3B&animation=fadeIn&fontAlignY=40" alt="Sanjaya Danushka" />
+  <img src="https://raw.githubusercontent.com/Sanjaya-Danushka/Sanjaya-Danushka/main/assets/red-whale-banner.svg" alt="RED WHALE — Cybersecurity" width="900" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=FF3B3B&center=true&vCenter=true&width=760&lines=Sanjaya+Danushka;AppSec+%26+Bug+Bounty;Penetration+Testing;Blue+Team+%26+DFIR;Cloud+%26+DevSecOps" alt="Sanjaya Danushka — Cybersecurity" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=FF3B3B&center=true&vCenter=true&width=760&lines=RED+WHALE;AppSec+%26+Bug+Bounty;Penetration+Testing;Blue+Team+%26+DFIR;Cloud+%26+DevSecOps" alt="RED WHALE — Cybersecurity" />
 
-  <img src="https://img.shields.io/badge/ROOT-whoami%20--cybersecurity-0D1117?style=for-the-badge&labelColor=FF3B3B" alt="whoami --cybersecurity" />
+  <img src="https://img.shields.io/badge/RED%20WHALE-0D1117?style=for-the-badge&labelColor=FF3B3B" alt="RED WHALE" />
   <img src="https://img.shields.io/badge/STATUS-AUTHORIZED%20SCOPE%20ONLY-0D1117?style=for-the-badge&labelColor=FF3B3B" alt="Authorized scope only" />
 
 </div>
@@ -12,10 +12,10 @@
 ---
 
 ```text
-┌─[ root@sanjaya ]─[ ~/profile ]────────────────────────────────────────┐
+┌─[ root@red-whale ]─[ ~/profile ]──────────────────────────────────────┐
 │ $ cat identity.json                                                   │
 │ {                                                                     │
-│   "name":     "Sanjaya Danushka",                                     │
+│   "handle":   "RED WHALE",                                            │
 │   "location": "Sri Lanka",                                            │
 │   "role":     "Cybersecurity Practitioner",                           │
 │   "focus":    ["AppSec & Bug Bounty", "Pentesting / Red Team",        │
@@ -27,9 +27,9 @@
 
 ## $ whoami
 
-I'm **Sanjaya Danushka**, based in Sri Lanka, focused on **offensive and defensive security** — finding real vulnerabilities in web applications and APIs, testing infrastructure safely, and building detections that catch the same techniques in a SOC.
+I'm **RED WHALE**, a Sri Lanka–based cybersecurity practitioner working across **offensive and defensive security** — finding real vulnerabilities in web applications and APIs, testing infrastructure safely, and building detections that catch the same techniques in a SOC.
 
-Before shifting focus to security, I built full-stack applications and cloud/DevOps systems (Python, JavaScript/TypeScript, APIs, PostgreSQL, Docker, Kubernetes, Linux). That engineering background shapes how I test: I understand how applications and infrastructure are built, so I can reason about where trust boundaries break — and how to fix them properly.
+My engineering and cloud/DevOps background (Python, JavaScript/TypeScript, APIs, PostgreSQL, Docker, Kubernetes, Linux) shapes how I test: I understand how applications and infrastructure are built, so I can reason about where trust boundaries break — and how to fix them properly.
 
 Right now I'm building hands-on evidence through lab reports, CTF writeups, small security tools, and detection rules rather than collecting tool forks.
 
@@ -110,7 +110,7 @@ Right now I'm building hands-on evidence through lab reports, CTF writeups, smal
 
 ## $ git log --oneline --background
 
-My engineering and DevOps work (full-stack apps, APIs, cloud infrastructure) lives on [@sanjayadanushka712](https://github.com/sanjayadanushka712). I bring that development perspective into security — especially when auditing APIs, cloud configs, and CI/CD pipelines.
+Engineering & DevOps roots: full-stack apps, APIs, and cloud infrastructure live on [@sanjayadanushka712](https://github.com/sanjayadanushka712). I bring that development perspective into security — especially when auditing APIs, cloud configs, and CI/CD pipelines.
 
 ---
 
