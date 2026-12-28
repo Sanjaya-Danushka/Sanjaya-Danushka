@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sanjaya-Danushka/Sanjaya-Danushka/main/assets/red-whale-wordmark.svg" alt="RED WHALE — Cybersecurity" width="560" />
+<img src="https://github.com/Sanjaya-Danushka/Sanjaya-Danushka/raw/refs/heads/main/assets/red-whale-wordmark.svg" alt="RED WHALE — Cybersecurity" width="560" />
 
 <br>
 
@@ -12,6 +12,8 @@
 ```text
 $ whoami
 RED WHALE — cybersecurity practitioner focused on breaking and defending systems.
+$ cat /etc/os-release
+BlackArch Linux
 $ cat focus
 AppSec & Bug Bounty · Pentesting / Red Team · Blue Team / SOC & DFIR · Cloud & DevSecOps
 $ echo $RULE
@@ -24,7 +26,7 @@ I work across **offensive and defensive security**: validating vulnerabilities i
 
 My engineering background — Python, JavaScript/TypeScript, APIs, PostgreSQL, Docker, Kubernetes, Linux — shapes how I assess systems. Knowing how applications and cloud infrastructure are built makes it easier to find broken trust boundaries and write fixes that actually hold up.
 
-This profile is built around hands-on evidence: lab reports, CTF writeups, small security tools, and detection rules rather than collections of tool forks.
+This profile is built around hands-on evidence: lab reports, CTF writeups, small security tools, and detection rules rather than collections of tool forks. Lab work runs on **BlackArch Linux**.
 
 ## Featured Projects
 
@@ -50,7 +52,7 @@ This profile is built around hands-on evidence: lab reports, CTF writeups, small
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![BlackArch](https://img.shields.io/badge/BlackArch-111111?style=flat-square&logo=archlinux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
